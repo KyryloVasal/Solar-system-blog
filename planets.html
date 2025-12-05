@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Планети Земної Групи</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .placeholder-img {
+            height: 200px;
+            background-color: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1em;
+            color: #6c757d;
+            font-weight: bold;
+            text-align: center;
+            border-top-left-radius: 0.25rem;
+            border-top-right-radius: 0.25rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="bg-primary text-white text-center p-4">
+        <h1>Світ Космосу</h1>
+    </header>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Головна</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Огляд</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="planets.html">Планети (Картки)</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gas_giants.html">Новини (Акордеон)</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <main class="container mt-4">
+        <h2>Планети Земної Групи</h2>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mt-3">
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="placeholder-img">Меркурій</div>
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Меркурій</h5>
+                        <p class="card-text">Найшвидша і найменша планета, найближча до Сонця.</p>
+                        <a href="#" class="btn btn-sm btn-outline-success">Читати</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="placeholder-img">Венера</div>
+                    <div class="card-body">
+                        <h5 class="card-title text-danger">Венера</h5>
+                        <p class="card-text">Найгарячіша планета через парниковий ефект.</p>
+                        <a href="#" class="btn btn-sm btn-outline-danger">Читати</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="placeholder-img">Земля</div>
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Земля</h5>
+                        <p class="card-text">Єдина відома планета з рідкою водою та життям.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary">Читати</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="placeholder-img">Марс</div>
+                    <div class="card-body">
+                        <h5 class="card-title text-warning">Марс</h5>
+                        <p class="card-text">Червона планета, об'єкт інтенсивних досліджень.</p>
+                        <a href="#" class="btn btn-sm btn-outline-warning">Читати</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </main>
+
+
+    <footer class="bg-dark text-white text-center p-3 mt-4">
+        <p>© 2025 Світ Космосу</p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
